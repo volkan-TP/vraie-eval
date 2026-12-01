@@ -9,11 +9,22 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-left: 5rem;
-  padding-right: 5rem;
+  padding-left: 7.5rem;
+  padding-right: 7.5rem;
 }
-.en-tete nav a {
+.en-tete a {
   margin: auto 5px;
+  text-decoration: none;
+}
+.contactez-moi {
+  border: 2px solid black;
+  background-color: #0f766e;
+  color: #fff;
+  border-radius: 5px;
+  height: 2rem;
+  width: 10rem;
+  text-align: center;
+  align-content: center;
 }
 .en-tete p {
   font-weight: bold;
@@ -26,11 +37,40 @@
   align-items: center;
   background-color: #f1f5f9;
   height: 300px;
-  padding-left: 5rem;
-  padding-right: 5rem;
+  padding-left: 7.5rem;
+  padding-right: 7.5rem;
+}
+h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 40px;
+}
+.profil h2 {
+  margin-bottom: 1rem;
+  color: #0f766e;
+  font-size: 20px;
 }
 .profil article {
   width: 30%;
+}
+.profil p {
+  margin-bottom: 1.5rem;
+}
+.profil a {
+  text-decoration: none;
+  border: 2px solid black;
+  background-color: #000;
+  color: #fff;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+}
+.profil a:last-child {
+  text-decoration: none;
+  border: 2px solid #0f766e;
+  background-color: #fff;
+  color: #0f766e;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  margin-left: 0.5rem;
 }
 .competences {
   display: flex;
