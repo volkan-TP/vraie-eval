@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.en-tete {
+  height: 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+.en-tete nav a {
+  margin: auto 5px;
+}
+.en-tete p {
+  font-weight: bold;
+  color: #000;
+}
+.profil {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f1f5f9;
+  height: 300px;
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+.profil article {
+  width: 30%;
+}
+.competences {
+  display: flex;
+  flex-flow: row wrap;
+}
