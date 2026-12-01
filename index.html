@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <header class="en-tete">
+    <header id="en-tete">
         <p>AM</p>
         <!-- Ouverture de la balise nav -->
         <nav>
@@ -23,7 +23,7 @@
         <a class="contactez-moi" href="">Contactez-moi</a>
     </header>
     <main>
-        <section class="profil">
+        <section id="profil">
             <article>
                 <h1>Alex Martin</h1>
                 <h2>Développeur Web & Web Mobile</h2>
@@ -35,9 +35,8 @@
             </article>
             <img src="image/io-images-photo-1103597.svg" alt="photo de profil d'Alex Martin" width="200px"
                 height="200px">
-            <!-- Je mets une balise figcaption en desous de la balise img  -->
         </section>
-        <section class="comp">
+        <section id="comp">
             <h2>Compétences</h2>
             <hr class="barre-titre">
             <div class="competences">
@@ -55,7 +54,8 @@
                 <p class="cat3">SGL/MariaDB</p>
             </div>
         </section>
-        <section class="exp">
+        <hr class="entre-sec">
+        <section id="exp">
             <h2>Expériences & Formations</h2>
             <hr class="barre-titre">
             <div class="frise">
@@ -82,8 +82,75 @@
                 </article>
             </div>
         </section>
+        <hr class="entre-sec">
+        <section id="projet-section">
+            <h2>Projets</h2>
+            <hr class="barre-titre">
+            <div class="projet-case">
+                <article class="projet">
+                    <img src="image/pexels-coffee-1867429_1920.jpg" alt="Café">
+                    <h3>Projet 01 - Café L'Atelier</h3>
+                    <p>Site vitrine responsive pour un torréfacteur artisanal avec carte interactive accessible.</p>
+                    <div class="comproj">
+                        <p class="cat1p">HTML5</p>
+                        <p class="cat2p">Flexbox</p>
+                        <p class="cat3p">WCAG</p>
+                    </div>
+                    <a href="">Voir le projet -></a>
+                </article>
+                <article class="projet">
+                    <img src="image/gtuignatov-fantastic-4805591_1920.jpg" alt="Technologies">
+                    <h3>Projet 02 - Webzine Tech</h3>
+                    <p>Mise en page éditoriales multi-colonnes réalisée en CSS Grid avec transitions douces</p>
+                    <div class="comproj">
+                        <p class="cat1p">CSS Grid</p>
+                        <p class="cat2p">W3C</p>
+                        <p class="cat3p">Animations</p>
+                    </div>
+                    <a href="">Voir le projet -></a>
+                </article>
+                <article class="projet">
+                    <img src="image/geralt-people-2944065_1920.jpg" alt="Galerie photo">
+                    <h3>Projet 03 - Galerie Photo</h3>
+                    <p>Portfolio photographique responsive optimisé mobile-first avec mode mouvement réduit</p>
+                    <div class="comproj">
+                        <p class="cat1p">CSS Grid</p>
+                        <p class="cat2p">W3C</p>
+                        <p class="cat3p">Responsive</p>
+                    </div>
+                    <a href="">Voir le projet -></a>
+                </article>
+            </div>
+        </section>
+        <section id="contact">
+            <article>
+                <h2>Contact</h2>
+                <hr class="barre-titre">
+                <p>Un projet, une opportunité de stage ou d'emploi ?</p>
+                <p>N'hésitez pas à me contacter.</p>
+            </article>
+            <article class="formulaire">
+                <form action="name">Nom complet *</form>
+                <input type="text" id="name" placeholder="Ex: Marie Dupont" required>
+                <form action="name">Adresse e-mail *</form>
+                <input type="email" id="email" placeholder="Marie.Dupont@exemple.fr" required>
+                <form action="message">Message *</form>
+                <input type="text" id="message" placeholder="Votre message..." required>
+                <button>Envoyer le message</button>
+            </article>
+        </section>
     </main>
-    <footer></footer>
+    <footer id="fin">
+        <article class="basgauche">
+            <h2>AM</h2>
+            <p>© 2026 Alex Martin — Tous droits réservés</p>
+        </article>
+        <div class="basdroite">
+            <p>GH</p>
+            <p>IN</p>
+            <p>@</p>
+        </div>
+    </footer>
 </body>
 
 </html>

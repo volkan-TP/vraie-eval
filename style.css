@@ -4,7 +4,7 @@
   padding: 0;
   font-family: Arial, Helvetica, sans-serif;
 }
-.en-tete {
+#en-tete {
   height: 4rem;
   display: flex;
   justify-content: space-between;
@@ -12,7 +12,7 @@
   padding-left: 7.5rem;
   padding-right: 7.5rem;
 }
-.en-tete a {
+#en-tete a {
   margin: auto 5px;
   text-decoration: none;
 }
@@ -26,11 +26,11 @@
   text-align: center;
   align-content: center;
 }
-.en-tete p {
+#en-tete p {
   font-weight: bold;
   color: #000;
 }
-.profil {
+#profil {
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-between;
@@ -44,18 +44,18 @@ h1 {
   margin: 0 0 0.5rem 0;
   font-size: 40px;
 }
-.profil h2 {
+#profil h2 {
   margin-bottom: 1rem;
   color: #0f766e;
   font-size: 20px;
 }
-.profil article {
+#profil article {
   width: 30%;
 }
-.profil p {
+#profil p {
   margin-bottom: 1.5rem;
 }
-.profil a {
+#profil a {
   text-decoration: none;
   border: 2px solid black;
   background-color: #000;
@@ -64,7 +64,7 @@ h1 {
   padding: 0.5rem 1rem;
 }
 /* Utilisation de lastchild pour modifier seulement le dernier bouton */
-.profil a:last-child {
+#profil a:last-child {
   text-decoration: none;
   border: 2px solid #0f766e;
   background-color: #fff;
@@ -73,7 +73,7 @@ h1 {
   padding: 0.5rem 1rem;
   margin-left: 0.5rem;
 }
-.comp {
+#comp {
   margin-left: 7.5rem;
   margin-right: 15rem;
 }
@@ -88,15 +88,17 @@ h1 {
   margin: 0.5rem 0.3rem;
   font-size: 16px;
 }
-.competences h2 {
-  flex-basis: 100%;
-}
 /* Modification de la ligne en dessous des titres */
 .barre-titre {
   width: 2.5rem;
   height: 0.3rem;
   background-color: #0f766e;
   margin: 0.3rem 0 1rem 0;
+}
+/* Barre entre les sections */
+.entre-sec {
+  background-color: rgba(100, 100, 10, 0.2);
+  margin: 5rem 7.5rem;
 }
 /* Modifications individuelles des badges */
 .cat1 {
@@ -111,7 +113,7 @@ h1 {
   border: 2px solid black;
   background-color: black;
 }
-.exp {
+#exp {
   margin: 5rem 7.5rem;
 }
 .frise {
@@ -126,7 +128,7 @@ h1 {
   position: absolute;
   left: 8px;
   top: 20px;
-  bottom: 80px;
+  bottom: 90px;
   width: 3px;
   background: #000;
 }
@@ -159,4 +161,152 @@ h1 {
 h4 {
   color: #0f766e;
   margin: 0.3rem 0;
+}
+#projet-section {
+  padding-left: 7.5rem;
+  padding-right: 7.5rem;
+  margin-bottom: 5rem;
+}
+.projet-case {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.projet {
+  border: 2px solid lightgray;
+  height: 450px;
+  border-radius: 15px;
+  margin: 0 1rem;
+}
+.projet img {
+  width: 90%;
+  height: 200px;
+  border-radius: 15px;
+  margin-left: 1.2rem;
+  margin-top: 0.8rem;
+}
+/* Je prends le h3 et le p de projet en une */
+.projet h3,
+.projet p {
+  margin: 1.2rem;
+}
+.comproj {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 2rem;
+}
+.cat1p {
+  border: 2px solid blue;
+  background-color: blue;
+  color: #fff;
+  border-radius: 20px;
+  padding: 5px;
+  font-size: 12px;
+  width: 4.5rem;
+  height: 2rem;
+  text-align: center;
+}
+.cat2p {
+  border: 2px solid green;
+  background-color: green;
+  color: #fff;
+  border-radius: 20px;
+  padding: 5px;
+  font-size: 12px;
+  width: 4.5rem;
+  height: 2rem;
+  text-align: center;
+}
+.cat3p {
+  border: 2px solid black;
+  background-color: black;
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px;
+  font-size: 12px;
+  width: 4.5rem;
+  height: 2rem;
+  text-align: center;
+}
+.comproj p {
+  margin: 0 0 2rem 1.2rem;
+}
+.projet a {
+  margin-left: 1.2rem;
+  text-decoration: none;
+  color: #0f766e;
+}
+#contact {
+  padding-left: 7.5rem;
+  padding-right: 7.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-color: #cbd5e1;
+  height: 400px;
+}
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  border: 2px solid #fff;
+  background-color: #fff;
+  border-radius: 10px;
+  height: 300px;
+  margin-top: 50px;
+}
+form {
+  margin-left: 2rem;
+}
+input {
+  width: 90%;
+  border-radius: 5px;
+  height: 2rem;
+  align-self: center;
+}
+.formulaire button {
+  width: 90%;
+  align-self: center;
+  height: 1.5rem;
+  border-radius: 5px;
+  background-color: #0f766e;
+  color: #fff;
+}
+#message {
+  height: 90px;
+}
+#fin {
+  height: 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 7.5rem;
+  padding-right: 7.5rem;
+  background-color: #0f172a;
+}
+#fin h2 {
+  font-weight: bold;
+  color: #fff;
+}
+#fin p {
+  color: #fff;
+  margin-left: 1.5rem;
+}
+.basgauche {
+  width: 30rem;
+  display: flex;
+  align-items: center;
+}
+.basdroite {
+  display: flex;
+  align-items: center;
+}
+.basdroite p {
+  border: 1px solid grey;
+  border-radius: 10000000px;
+  padding: 5px;
+}
+@media screen and (min-width: 768px) {
+  .projet-case {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
