@@ -63,6 +63,7 @@ h1 {
   border-radius: 5px;
   padding: 0.5rem 1rem;
 }
+/* Utilisation de lastchild pour modifier seulement le dernier bouton */
 .profil a:last-child {
   text-decoration: none;
   border: 2px solid #0f766e;
@@ -72,7 +73,90 @@ h1 {
   padding: 0.5rem 1rem;
   margin-left: 0.5rem;
 }
+.comp {
+  margin-left: 7.5rem;
+  margin-right: 15rem;
+}
 .competences {
   display: flex;
   flex-flow: row wrap;
+}
+.competences p {
+  color: #fff;
+  border-radius: 20px;
+  padding: 5px;
+  margin: 0.5rem 0.3rem;
+  font-size: 16px;
+}
+.competences h2 {
+  flex-basis: 100%;
+}
+/* Modification de la ligne en dessous des titres */
+.barre-titre {
+  width: 2.5rem;
+  height: 0.3rem;
+  background-color: #0f766e;
+  margin: 0.3rem 0 1rem 0;
+}
+/* Modifications individuelles des badges */
+.cat1 {
+  border: 2px solid blue;
+  background-color: blue;
+}
+.cat2 {
+  border: 2px solid green;
+  background-color: green;
+}
+.cat3 {
+  border: 2px solid black;
+  background-color: black;
+}
+.exp {
+  margin: 5rem 7.5rem;
+}
+.frise {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  padding-left: 30px;
+}
+/* Ligne pour frise */
+.frise::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 20px;
+  bottom: 80px;
+  width: 3px;
+  background: #000;
+}
+.evenement {
+  position: relative;
+  margin-bottom: 24px;
+  padding: 16px 20px;
+}
+/* Déplacement de la date à gauche de la frise */
+.evenement span {
+  position: absolute;
+  top: 20px;
+  left: -175px;
+  width: 105px;
+  text-align: right;
+  font-weight: bold;
+}
+/* Rond d'évenements */
+.evenement::before {
+  content: "";
+  position: absolute;
+  left: -29px;
+  top: 20px;
+  width: 13px;
+  height: 13px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  background-color: #fff;
+}
+h4 {
+  color: #0f766e;
+  margin: 0.3rem 0;
 }
